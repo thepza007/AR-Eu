@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>AR for Learning Kid</title>
+
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+  </head>
+
+  <body style="margin: 0; overflow:hidden;">
+    
+    <a-scene
+      embedded
+      arjs="sourceType: webcam; debugUIEnabled: false;"
+      vr-mode-ui="enabled: false">
+
+<a-assets>
+  <a-asset-item id="sceneModel" src="/A/scene.gltf"></a-asset-item>
+  <a-assets-item id="sceneModel1" src="/B/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel2" src="/C/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel3" src="/D/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel4" src="/E/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel5" src="/F/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel6" src="/G/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel7" src="/H/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel8" src="/I/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel9" src="/J/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel10" src="/K/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel11" src="/L/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel12" src="/M/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel13" src="/N/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel14" src="/O/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel15" src="/P/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel16" src="/Q/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel17" src="/R/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel18" src="/S/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel19" src="/T/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel20" src="/U/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel21" src="/V/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel22" src="/W/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel23" src="/X/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel24" src="/Y/scene.gltf"></a-assets-item>
+  <a-assets-item id="sceneModel25" src="/Z/scene.gltf"></a-assets-item>
+  <audio id="soundA" src="/A/A.mp3" preload="auto"></audio>
+  <audio id="soundB" src="/B/B.mp3" preload="auto"></audio>
+  <audio id="soundC" src="/C/C.mp3" preload="auto"></audio>
+  <audio id="soundD" src="/D/D.mp3" preload="auto"></audio>
+  <audio id="soundE" src="/E/E.mp3" preload="auto"></audio>
+  <audio id="soundF" src="/F/F.mp3" preload="auto"></audio>
+  <audio id="soundG" src="/G/G.mp3" preload="auto"></audio>
+  <audio id="soundH" src="/H/H.mp3" preload="auto"></audio>
+  <audio id="soundI" src="/I/I.mp3" preload="auto"></audio>
+  <audio id="soundJ" src="/J/J.mp3" preload="auto"></audio>
+  <audio id="soundK" src="/K/K.mp3" preload="auto"></audio>
+  <audio id="soundL" src="/L/L.mp3" preload="auto"></audio>
+  <audio id="soundM" src="/M/M.mp3" preload="auto"></audio>
+  <audio id="soundN" src="/N/N.mp3" preload="auto"></audio>
+  <audio id="soundO" src="/O/O.mp3" preload="auto"></audio>
+  <audio id="soundP" src="/P/P.mp3" preload="auto"></audio>
+  <audio id="soundQ" src="/Q/Q.mp3" preload="auto"></audio>
+  <audio id="soundR" src="/R/R.mp3" preload="auto"></audio>
+  <audio id="soundS" src="/S/S.mp3" preload="auto"></audio>
+  <audio id="soundT" src="/T/T.mp3" preload="auto"></audio>
+  <audio id="soundU" src="/U/U.mp3" preload="auto"></audio>
+  <audio id="soundV" src="/V/V.mp3" preload="auto"></audio>
+  <audio id="soundW" src="/W/W.mp3" preload="auto"></audio>
+  <audio id="soundX" src="/X/X.mp3" preload="auto"></audio>
+  <audio id="soundY" src="/Y/Y.mp3" preload="auto"></audio>
+  <audio id="soundZ" src="/Z/Z.mp3" preload="auto"></audio>  
+</a-assets>
+      <!-- กลุ่มวัตถุ -->
+      <a-entity position="0 0 -3">
+        <!-- ตัวอักษร A -->
+        <a-entity
+          text="value: A; color: #272AF5; align: center; width: 8"
+          position="-1.2 2.5 -1"
+          animation__bounce="
+            property: scale;
+            dir: alternate;
+            dur: 600;
+            loop: true;
+            easing: easeInOutQuad;
+            to: 0.60 0.60 0.60">
+        </a-entity>
+        <!-- โมเดล 3D -->
+        <a-entity
+          id="model"
+          class="clickable"
+          gltf-model="#sceneModel"
+          scale="0.15 0.15 0.15"
+          position="-0.999 2.5 -1"
+          sound="src: #soundA; on: click; poolSize: 3"
+          animation__bounce="
+            property: scale;
+            dir: alternate;
+            dur: 600;
+            loop: true;
+            easing: easeInOutQuad;
+            to: 0.18 0.18 0.18">
+        </a-entity>
+      </a-entity>
+      
+<!-- ================= กลุ่มที่ 1 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: B; color:  #7327F5; align: center; width: 8"
+    position="-0.7 2.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel1"
+    scale="0.15 0.15 0.15"
+    position="-0.444 2.4 -1"
+    sound="src: #soundB; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.18 0.18 0.18">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 2 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: C; color: #00ffcc; align: center; width: 8"
+    position="-0.2 2.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel2"
+    scale="0.1 0.1 0.1"
+    position="0.0111 2.5 -1"
+    sound="src: #soundC; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.01 0.01 0.01">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 3 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: D; color: #F56127; align: center; width: 8"
+    position="0.35 2.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel3"
+    scale="0.2 0.2 0.2"
+    position="0.6 2.6 -1"
+    sound="src: #soundD; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.1 0.1 0.1">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 4 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: E; color: #F52727; align: center; width: 8"
+    position="0.88 2.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel4"
+    scale="0.9 0.9 0.9"
+    position="1.1 2.4 -1"
+    sound="src: #soundE; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.8 0.8 0.8">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 5 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: F; color: #F57627; align: center; width: 8"
+    position="1.5 2.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel5"
+    scale="0.9 0.9 0.9"
+    position="1.8 2.3 -1"
+    sound="src: #soundF; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.8 0.8 0.8">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 6 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: G; color: #F670FF; align: center; width: 8"
+    position="-1.2 2 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel6"
+    scale="0.001 0.001 0.001"
+    position="-1 1.9 -1"
+    sound="src: #soundG; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.002 0.002 0.002">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 7 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: H; color: #FA6120; align: center; width: 8"
+    position="-0.7 2 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel7"
+    scale="0.4 0.4 0.4"
+    position="-0.4 1.9 -1"
+    sound="src: #soundH; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.3 0.3 0.3">
+  </a-entity>
+
+</a-entity>
+
+
+<!-- ================= กลุ่มที่ 8 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: I; color: #B500FC; align: center; width: 8"
+    position="-0.2 2 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel8"
+    scale="0.1 0.1 0.1"
+    position="0 1.9 -1"
+    sound="src: #soundI; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.01 0.01 0.01">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 9 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: J; color: #0086FC; align: center; width: 8"
+    position="0.35 2 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel9"
+    scale="0.0006 0.0006 0.0006"
+    position="0.5 1.9 -1"
+    sound="src: #soundJ; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.0002 0.0002 0.0002">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 10 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: K; color: #6BB8FF; align: center; width: 8"
+    position="0.88 2 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel10"
+    scale="0.03 0.03 0.03"
+    position="1.1 1.9 -1"
+    sound="src: #soundK; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.02 0.02 0.02">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 11 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: L; color: #6BFFD8; align: center; width: 8"
+    position="1.5 2 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel11"
+    scale="0.05 0.05 0.05"
+    position="1.8 1.9 -1"
+    sound="src: #soundL; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.04 0.04 0.04">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 12 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: M; color: #F3A3FF; align: center; width: 8"
+    position="-1.2 1.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel12"
+    scale="0.09 0.09 0.09"
+    position="-1 1.4 -1"
+    sound="src: #soundM; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.07 0.07 0.07">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 13 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: N; color: #663333; align: center; width: 8"
+    position="-0.7 1.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel13"
+    scale="0.5 0.5 0.5"
+    position="-0.5 1.5 -1"
+    sound="src: #soundN; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.4 0.4 0.4">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 14 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: O; color: #66CC00; align: center; width: 8"
+    position="-0.2 1.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel14"
+    scale="0.02 0.02 0.02"
+    position="0.01 1.4 -1"
+    sound="src: #soundO; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.01 0.01 0.01">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 15 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: P; color: #CC3300; align: center; width: 8"
+    position="0.35 1.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel15"
+    scale="0.2 0.2 0.2"
+    position="0.6 1.4 -1"
+    sound="src: #soundP; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.1 0.1 0.1">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 16 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: Q; color: #99CC33; align: center; width: 8"
+    position="0.88 1.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel16"
+    scale="0.002 0.002 0.002"
+    position="1.1 1.4 -1"
+    sound="src: #soundQ; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.001 0.001 0.001">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 17 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: R; color: #FF66CC; align: center; width: 8"
+    position="1.5 1.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel17"
+    scale="0.03 0.03 0.03"
+    position="1.9 1.5 -1"
+    sound="src: #soundR; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.02 0.02 0.02">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 18 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: S; color: #FF33FF; align: center; width: 8"
+    position="-1.2 1 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel18"
+    scale="0.04 0.04 0.04"
+    position="-1.001 0.99 -1"
+    sound="src: #soundS; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.03 0.03 0.03">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 19 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: T; color: #CC33CC; align: center; width: 8"
+    position="-0.7 1 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel19"
+    scale="0.4 0.4 0.4"
+    position="-0.5 0.9 -1"
+    sound="src: #soundT; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.3 0.3 0.3">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 20 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: U; color: #6BFFD8; align: center; width: 8"
+    position="-0.2 1 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel20"
+    scale="0.04 0.04 0.04"
+    position="-0.01 0.9 -1"
+    sound="src: #soundU; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.03 0.03 0.03">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 21 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: V; color: #0086FC; align: center; width: 8"
+    position="0.35 1 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel21"
+    scale="0.5 0.5 0.5"
+    position="0.6 1 -1"
+    sound="src: #soundV; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.4 0.4 0.4">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 22 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: W; color: #66CC00; align: center; width: 8"
+    position="0.88 1 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel22"
+    scale="0.003 0.003 0.003"
+    position="1.1 0.9 -1"
+    sound="src: #soundW; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.002 0.002 0.002">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 23 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: X; color: #6BFFD8; align: center; width: 8"
+    position="1.5 1 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel23"
+    scale="0.003 0.003 0.003"
+    position="1.8 0.99 -1"
+    sound="src: #soundX; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.002 0.002 0.002">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 24 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: Y; color: #F3A3FF; align: center; width: 8"
+    position="-1.2 0.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel24"
+    scale="0.3 0.3 0.3"
+    position="-1 0.5 -1"
+    sound="src: #soundY; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.2 0.2 0.2">
+  </a-entity>
+
+</a-entity>
+
+<!-- ================= กลุ่มที่ 25 ================= -->
+<a-entity position="0 0 -3">
+
+  <a-entity
+    text="value: Z; color: #0086FC; align: center; width: 8"
+    position="-0.7 0.5 -1"
+    animation__float="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      easing: easeInOutQuad;
+      to: 0.60 0.60 0.60">
+  </a-entity>
+
+  <a-entity
+    class="clickable"
+    gltf-model="#sceneModel25"
+    scale="0.02 0.02 0.02"
+    position="-0.5 0.6 -1"
+    sound="src: #soundZ; on: click"
+    animation__bounce="
+      property: scale;
+      dir: alternate;
+      dur: 1800;
+      loop: true;
+      to: 0.01 0.01 0.01">
+  </a-entity>
+
+</a-entity>
+      <!-- กล้อง + cursor -->
+      <a-camera>
+        <a-cursor rayOrigin="mouse"></a-cursor>
+      </a-camera>
+
+    </a-scene>
+  </body>
+</html>
